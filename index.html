@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zijian Qiu · Biostatistics & Data Science</title>
+  <meta name="description" content="Zijian Qiu: M.S. student in Biostatistics and Data Science at Weill Cornell. Projects in statistics, machine learning, and LLM applications for health data.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230f766e'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-family='Arial'>ZQ</text></svg>">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <h1>Zijian Qiu</h1>
+      <p class="role">M.S. in Biostatistics and Data Science · Weill Cornell Graduate School of Medical Sciences · Expected Dec 2027</p>
+      <p class="lede">I analyze clinical, survey, and medical imaging data with statistical models and machine learning, and build LLM tools whose output I can check against the source.</p>
+      <nav class="links" aria-label="Contact">
+        <a href="https://github.com/jason4real88">GitHub</a>
+        <a href="mailto:jasonqiu816@gmail.com">jasonqiu816@gmail.com</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section aria-labelledby="projects">
+      <h2 id="projects">Projects</h2>
+
+      <article class="card featured">
+        <div class="card-head">
+          <h3>ICH/FDA Statistics Guidance Assistant (RAG)</h3>
+          <span class="when">Nov 2026 · personal project</span>
+        </div>
+        <ul>
+          <li>Retrieval-augmented Q&amp;A over six clinical-trial statistics guidances (ICH E9, E9(R1), and four FDA guidances; 195 pages), with answers from the Claude API that cite the exact excerpt and page.</li>
+          <li>Compared BM25, vector (bge-small embeddings in Chroma), and hybrid search on 44 page-labelled questions with bootstrap confidence intervals: hybrid search reached Hit@5 0.89 (95% CI 0.77–0.98), and BM25 proved a strong baseline on regulatory text.</li>
+          <li>Served through a FastAPI service and an MCP server; packaged with Docker and tested in GitHub Actions.</li>
+        </ul>
+        <p class="tags"><span>Python</span><span>RAG</span><span>Claude API</span><span>Chroma</span><span>MCP</span><span>FastAPI</span><span>Docker</span></p>
+        <p class="actions"><a href="https://github.com/jason4real88/ich-stats-rag">Code &amp; evaluation →</a></p>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h3>Kaggle RSNA Intracranial Aneurysm Detection</h3>
+          <span class="when">Sep–Nov 2025 · Silver Medal, top 5%</span>
+        </div>
+        <ul>
+          <li>Built a DICOM preprocessing pipeline (pydicom, OpenCV) for CTA, MRA, and MRI scans: orientation correction, normalization, cropping, quality filtering, and augmentation.</li>
+          <li>Trained EfficientNetV2-B3 with 10-fold cross-validation and test-time augmentation, ensembled with 3D CenterNet for ROI AUC 0.94.</li>
+        </ul>
+        <p class="tags"><span>Python</span><span>CNNs</span><span>Medical imaging</span></p>
+        <p class="note">Competition data can't be redistributed, so this project is described here without code.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h3>Diabetes Prediction from CDC Survey Data</h3>
+          <span class="when">Nov 2026 – present · course group project</span>
+        </div>
+        <ul>
+          <li>Cleaned 253,680 CDC BRFSS records and caught a mislabeled outcome (4,631 prediabetes cases coded as non-diabetic).</li>
+          <li>Class-weighted random forest reached ROC AUC 0.834 and recall 0.78 on 49,810 held-out respondents; a 5-variable checkup model reached AUC 0.792 vs. 0.829 with all 21 variables.</li>
+          <li>Adjusted odds of diabetes were 2.78× with high blood pressure and 1.47× per 5 BMI points.</li>
+        </ul>
+        <p class="tags"><span>Python</span><span>scikit-learn</span><span>Logistic regression</span><span>Random forests</span></p>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h3>Dou Dizhu Card Game with Computer Opponents</h3>
+          <span class="when">Aug 2026 · personal project, built with OpenAI Codex</span>
+        </div>
+        <ul>
+          <li>Playable card game (one player vs. two computer opponents) in Python and Pygame, organized into six modules (about 1,270 lines).</li>
+          <li>Rule engine classifies 14 hand types and decides which play beats which; computer players rank legal plays with heuristic scores and bid from a hand-strength score.</li>
+        </ul>
+        <p class="tags"><span>Python</span><span>Pygame</span><span>Game AI</span></p>
+        <p class="actions"><a href="https://github.com/jason4real88/dou-dizhu">Code →</a></p>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h3>Telegram AI Work Assistant</h3>
+          <span class="when">personal project</span>
+        </div>
+        <ul>
+          <li>Ran an OpenClaw AI agent in Docker and connected it to Telegram as a personal work assistant.</li>
+        </ul>
+        <p class="tags"><span>Docker</span><span>AI agents</span><span>Telegram</span></p>
+      </article>
+
+      <div class="grid">
+        <article class="card small">
+          <div class="card-head">
+            <h3>BMI and Glucose by Gallstone Status</h3>
+            <span class="when">Nov 2026 – present · Biostatistics I team project</span>
+          </div>
+          <p>On a 319-patient clinical dataset with heavily right-skewed glucose, estimated the BMI–glucose association with Spearman's ρ = 0.33 (bootstrap 95% CI 0.22–0.43), robust to excluding diabetic patients and influential points.</p>
+          <p class="tags"><span>R</span><span>Nonparametric</span><span>Bootstrap</span></p>
+        </article>
+
+        <article class="card small">
+          <div class="card-head">
+            <h3>Simulation Studies</h3>
+            <span class="when">Oct–Nov 2026 · coursework</span>
+          </div>
+          <p>10,000-replicate Monte Carlo comparison of ANOVA, Welch, and Kruskal–Wallis tests: under unequal variances, Welch's test cut the Type II error from 0.80 to 0.62. Implemented inverse-transform and acceptance–rejection samplers in Python.</p>
+          <p class="tags"><span>R</span><span>Python</span><span>Monte Carlo</span></p>
+        </article>
+
+        <article class="card small">
+          <div class="card-head">
+            <h3>Multivariate Analysis of USDA Nutrient Profiles</h3>
+            <span class="when">Oct–Nov 2026 · coursework</span>
+          </div>
+          <p>PCA on 23 nutrients across 2,121 foods; exploratory factor analysis after KMO, Bartlett, and parallel-analysis checks, refined to a 3-factor model explaining 61% of variance.</p>
+          <p class="tags"><span>R</span><span>PCA</span><span>Factor analysis</span></p>
+        </article>
+      </div>
+      <p class="note">Course projects are summarized without code, in line with course policies.</p>
+    </section>
+
+    <section aria-labelledby="experience">
+      <h2 id="experience">Experience</h2>
+      <article class="card">
+        <div class="card-head">
+          <h3>Infant Formula R&amp;D Intern · Health and Happiness (H&amp;H) Group</h3>
+          <span class="when">Aug–Nov 2025</span>
+        </div>
+        <ul>
+          <li>Designed controlled experiments and analyzed subject data for a new clinical formula.</li>
+          <li>Built templates and dashboards for 10+ sensory evaluations, improving feedback collection and analysis efficiency by about 20%.</li>
+          <li>Benchmarked 5 products against 55 competitors; scoop-mass analysis informed a redesign that cut preparation time by 30%.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section aria-labelledby="education">
+      <h2 id="education">Education</h2>
+      <dl class="edu">
+        <dt>Weill Cornell Graduate School of Medical Sciences</dt>
+        <dd>M.S. in Biostatistics and Data Science · Expected Dec 2027</dd>
+        <dt>South China Agricultural University</dt>
+        <dd>B.Eng. in Food Quality and Safety · 2021–2026 · WES GPA 3.72/4.00</dd>
+        <dt>University of California, Berkeley</dt>
+        <dd>Exchange Student · Spring 2025</dd>
+      </dl>
+    </section>
+
+    <section aria-labelledby="skills">
+      <h2 id="skills">Skills</h2>
+      <dl class="skills">
+        <dt>Programming</dt><dd>Python (pandas, NumPy, scikit-learn, SciPy), R (tidyverse, ggplot2, Shiny), Stata, MATLAB</dd>
+        <dt>Statistics</dt><dd>Linear and logistic regression, ANOVA, nonparametric tests, bootstrap, Monte Carlo simulation, PCA and factor analysis, experimental design</dd>
+        <dt>Machine learning</dt><dd>Random forests, cross-validation, CNNs (EfficientNetV2, 3D CenterNet)</dd>
+        <dt>LLM &amp; engineering</dt><dd>Claude API, MCP, retrieval-augmented generation (BM25, Chroma), FastAPI, Docker, Git</dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>© 2026 Zijian Qiu</p>
+  </footer>
+</body>
+</html>
