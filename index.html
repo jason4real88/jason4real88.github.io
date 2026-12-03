@@ -27,6 +27,20 @@
 
       <article class="card featured">
         <div class="card-head">
+          <h3>LLM-Assisted Meta-Analysis of Probiotic Trials</h3>
+          <span class="when">Dec 2026 · personal project, built with Claude Code</span>
+        </div>
+        <ul>
+          <li>Pipeline that loads 3,328 PubMed records into SQLite, has the Claude API screen abstracts and extract trial data as schema-validated JSON, and pools effects in R with metafor. Every extracted number must appear in a verbatim quote from the source.</li>
+          <li>Scored every stage against a Cochrane review (CD003048) with SQL views: screening kept 62 of 64 included trials (sensitivity 96.9%) while forwarding only 6.5% of records, and 100% of evidence quotes were found in the source.</li>
+          <li>Pooled duration of diarrhoea from verified data: −23.4 h (95% CI −32.3 to −14.5, 5 trials) vs. Cochrane's −21.3 h (56 trials). The full run on Claude Haiku 5.5 cost $0.30, and each disagreement with Cochrane is written up.</li>
+        </ul>
+        <p class="tags"><span>Python</span><span>R</span><span>SQL</span><span>Claude API</span><span>Meta-analysis</span><span>PubMed</span></p>
+        <p class="actions"><a href="https://github.com/jason4real88/probiotic-evidence-llm">Code &amp; evaluation →</a></p>
+      </article>
+
+      <article class="card featured">
+        <div class="card-head">
           <h3>ICH/FDA Statistics Guidance Assistant (RAG)</h3>
           <span class="when">Nov 2026 · personal project</span>
         </div>
@@ -150,10 +164,10 @@
     <section aria-labelledby="skills">
       <h2 id="skills">Skills</h2>
       <dl class="skills">
-        <dt>Programming</dt><dd>Python (pandas, NumPy, scikit-learn, SciPy), R (tidyverse, ggplot2, Shiny), Stata, MATLAB</dd>
-        <dt>Statistics</dt><dd>Linear and logistic regression, ANOVA, nonparametric tests, bootstrap, Monte Carlo simulation, PCA and factor analysis, experimental design</dd>
+        <dt>Programming</dt><dd>Python (pandas, NumPy, scikit-learn, SciPy), R (tidyverse, ggplot2, Shiny, metafor), SQL (SQLite), Stata, MATLAB</dd>
+        <dt>Statistics</dt><dd>Linear and logistic regression, ANOVA, nonparametric tests, bootstrap, Monte Carlo simulation, meta-analysis, PCA and factor analysis, experimental design</dd>
         <dt>Machine learning</dt><dd>PyTorch, scikit-learn, random forests, cross-validation, CNNs (EfficientNetV2, 3D CenterNet)</dd>
-        <dt>LLM &amp; engineering</dt><dd>Claude API, MCP, retrieval-augmented generation (BM25, Chroma), FastAPI, Docker, Git</dd>
+        <dt>LLM &amp; engineering</dt><dd>Claude API (batch jobs, structured outputs), MCP, retrieval-augmented generation (BM25, Chroma), FastAPI, Docker, Git, GitHub Actions</dd>
       </dl>
     </section>
   </main>
