@@ -13,7 +13,7 @@
     <div class="wrap">
       <h1>Zijian Qiu</h1>
       <p class="role">M.S. in Biostatistics and Data Science · Weill Cornell Graduate School of Medical Sciences · Expected Dec 2027</p>
-      <p class="lede">I analyze clinical, survey, and medical imaging data with statistical models and machine learning, and build LLM tools whose output I can check against the source.</p>
+      <p class="lede">I analyze clinical, survey, transportation, and medical imaging data with statistical models and machine learning, and build LLM tools whose output I can check against the source.</p>
       <nav class="links" aria-label="Contact">
         <a href="https://github.com/jason4real88">GitHub</a>
         <a href="mailto:jasonqiu816@gmail.com">jasonqiu816@gmail.com</a>
@@ -24,6 +24,20 @@
   <main class="wrap">
     <section aria-labelledby="projects">
       <h2 id="projects">Projects</h2>
+
+      <article class="card featured">
+        <div class="card-head">
+          <h3>Who Paid for NYC Congestion Pricing?</h3>
+          <span class="when">Dec 2026 · personal project, built with Claude Code</span>
+        </div>
+        <ul>
+          <li>DuckDB pipeline over 1.09 billion NYC taxi and Uber/Lyft trips (2023–2026), downloaded and aggregated one month at a time, with Census income data mapped onto 263 taxi zones.</li>
+          <li>Estimated the effect of the January 2025 congestion fee with difference-in-differences and event studies (Poisson and fixed-effects regressions, net of the 2023–24 trend): Uber/Lyft riders inside the zone paid $2.13 more per trip on a $1.46 fee, and trips into the zone from the poorest fifth of neighbourhoods fell 6.6% while trips from the richest fifth rose 2.4%.</li>
+          <li>Added a Claude text-to-SQL assistant with SQL safety checks, scored on 32 hand-checked questions: Claude Haiku 5.5 and Opus 5.5 each answered 31, with Haiku at about 1/20 of the cost.</li>
+        </ul>
+        <p class="tags"><span>Python</span><span>SQL</span><span>DuckDB</span><span>Causal inference</span><span>Claude API</span><span>Geospatial</span></p>
+        <p class="actions"><a href="https://github.com/jason4real88/nyc-congestion-pricing">Code &amp; findings →</a></p>
+      </article>
 
       <article class="card featured">
         <div class="card-head">
@@ -164,8 +178,8 @@
     <section aria-labelledby="skills">
       <h2 id="skills">Skills</h2>
       <dl class="skills">
-        <dt>Programming</dt><dd>Python (pandas, NumPy, scikit-learn, SciPy), R (tidyverse, ggplot2, Shiny, metafor), SQL (SQLite), Stata, MATLAB</dd>
-        <dt>Statistics</dt><dd>Linear and logistic regression, ANOVA, nonparametric tests, bootstrap, Monte Carlo simulation, meta-analysis, PCA and factor analysis, experimental design</dd>
+        <dt>Programming</dt><dd>Python (pandas, NumPy, scikit-learn, SciPy, GeoPandas), R (tidyverse, ggplot2, Shiny, metafor), SQL (SQLite, DuckDB), Stata, MATLAB</dd>
+        <dt>Statistics</dt><dd>Linear and logistic regression, difference-in-differences and event studies, fixed-effects and Poisson regression, ANOVA, nonparametric tests, bootstrap, Monte Carlo simulation, meta-analysis, PCA and factor analysis, experimental design</dd>
         <dt>Machine learning</dt><dd>PyTorch, scikit-learn, random forests, cross-validation, CNNs (EfficientNetV2, 3D CenterNet)</dd>
         <dt>LLM &amp; engineering</dt><dd>Claude API (batch jobs, structured outputs), MCP, retrieval-augmented generation (BM25, Chroma), FastAPI, Docker, Git, GitHub Actions</dd>
       </dl>
